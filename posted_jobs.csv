@@ -1,4 +1,11 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Staff Machine Learning Engineer, Pricing and Customization",Full-time,,,Barcelona,Software Development,2026-12-17,2027-03-18,"About The Role As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by millions of travelers worldwide, owning them from development through real-time production deployment. Pricing and sort shape what travelers see first and what they pay, so your work moves conversion and revenue directly. The role goes well beyond the model: you'll challenge how products are built and presented, make data-backed cases for better alternatives, and take your results to executive stakeholders. What Would Your Day-to-day Look Like Implement automated, reusable ML training pipelines that power consistent, scalable model delivery across the partner portfolio Develop and deploy real-time ML pricing solutions to production, owning the full path from model to live environment Challenge existing product construction and UX, building data-backed business cases to ship alternatives that improve the customer experience Build ETL pipelines with thoughtful feature engineering so pricing models get clean, reliable inputs Contribute to the development and management of the data pipelines that power our decision-making Measure business performance by identifying and refining KPIs and creating reporting frameworks that monitor them continuously Find new opportunities for revenue growth by becoming the expert on our data and customers An ideal candidate has Deep understanding of ML algorithms and when to apply them to pricing, sort, or similar commercial problems A track record of designing, implementing, and deploying pricing models into production using modern technologies Proficiency in Python, an object-oriented language, and SQL, applied to production ML systems rather than exploratory work Experience with data modeling, software architecture, and distributed data processing frameworks at scale, along with the data engineering practices needed to run them well Shipped high-impact models at scale on a consumer product Strong analytical instincts and attention to detail, with a habit of catching issues before they reach production A product mindset that keeps the customer outcome in view, even when the work is deeply technical Experience using data visualization to explain model behavior and business insights Clear, collaborative communication across data science, engineering, and business audiences, including presenting pricing decisions and performance to executive stakeholders Creative problem-solving and critical thinking applied to complex problems that span data, product, and business impact Perks And Benefits Of Working With Us Well-funded and proven startup with large ambitions, competitive salary, upsides of pre-IPO equity packages Hopper covers the cost of employee premiums for private medical and dental coverage via Cigna Hopper also offers private life and accident coverage Please ask us about our very generous parental leave, much above industry standards! Access to co-working space on demand through Flex Desk AND Work-from-home stipend Unlimited PTOHopper offers a monthly cash allowances for gym memberships and to cover home office expenses for a comfortable remote working experience Carrot Cash travel stipend Entrepreneurial culture where pushing limits and taking risks is everyday business Open communication with management and company leadership Small, dynamic teams = massive impact About Hopper At Hopper, we're building the leading travel technology platform in the world, and we're doing it by solving real problems for real travelers globally. Our Hopper consumer booking platforms and HTS (Hopper Technology Solutions), our B 2 B business, provide AI-driven travel technology solutions to travelers across 172 countries around the globe. We combine massive amounts of data and AI with proprietary models to make that happen, not just another booking engine, but a fundamentally better way to plan and experience travel for our customers and our partners. We are proof that better-for-the-customer and better-for-the-business can be one in the same. And we're continuing to grow fast! The Hopper app has been downloaded over 120 million times, with 70% of our users being Gen Z and Millennials, next-generation travelers. Via our B 2 B division, HTS, we work with the world's leading banks, airlines and travel providers, including Capital One, Frontier, Wizz Air, Air Canada, Uber, Royal Bank of Canada (RBC), Nubank, and more, supercharging their direct channels with HTS’ travel fintech, AI, loyalty and e-commerce products. That's our trajectory: we started as a small, disruptive app within the travel space, and now we're the infrastructure powering travel technology for brands globally What That Looks Like In Practice Hopper and its B 2 B division, HTS (Hopper Technology Solutions) are growing quickly; the company sells billions in travel and travel fintech every year Our fintech products, including Cancel for Any Reason and Disruption Assistance for Any Reason, post exceptionally strong customer satisfaction because the terms are clear and resolutions are instant, no questions asked The Hopper consumer channels have garnered 120 M+ app downloads Our B 2 B business, HTS reaches 877 M+ cardholders through global bank partnerships and $4. 2 T in card spend Hopper’s B 2 B business sells travel fintech in 172 countries, and 400 M travelers are exposed to our fintech products every year HTS Assist, our agentic AI customer service solution, is live with several partners. It has handled 1 M trips end-to-end at 92% lower cost per conversation than a human agent HTS Media & Offers connects over 100 travel brands, destinations and merchants with travelers at the moment they plan, book and pay. For our partners, it means new revenue and more engaged customers. For the nearly 3 million travelers we reach, it means offers that are relevant to the trip they’re actually taking Come take off with us! While this role utilizes automated systems to assess candidate suitability, every actionable decision is made by a human member of our team. Under local regulations, you have the right to understand the principal factors used in this assessment, request a correction of your data, or request a human review of any automated decision. To exercise these rights, please contact recruitment@hopper. com Compensation Range: €233, 300 - €279, 960.",http://www.hopper.com/careers,https://ca.linkedin.com/company/hopper,Hopper,https://images.ctfassets.net/dllbbq2u2bi6/1ljbhGbrAIXEfeC6nwU91h/c3d93d7128cc0a453eb8a51a0d854b44/WestCap_DigiAdv_LOGO-1024x118_1.webp,Software Development,,Privately Held,http://www.hopper.com,"Montreal, QC","Hopper is a global travel platform that powers Hopper’s mobile app, as well as partners' direct channels via HTS (Hopper Technology Solutions). 
+
+Hopper combines a best-in-class travel agency, industry-leading e-commerce, and proprietary financial services to help users travel better — and partners earn more. To do this, the company developed several unique fintech ancillaries that address everything from pricing volatility to avoiding trip disruptions. Through HTS, Hopper’s B2B business, the company supercharges its partners’ direct channels with its full suite of offerings. 
+
+Hopper sells billions worth of travel and travel fintech every year. The Hopper app has over 120 million downloads, and 70% of users are Gen-Z and Millennials travelers. HTS powers many of the world’s leading brands with travel fintech ancillaries, partner-branded travel portals, and industry-leading e-commerce. Hopper’s proprietary fintech ancillaries include Price Freeze, Cancel for Any Reason, and Premium Disruption Assistance.
+
+To find out more about the Hopper app, visit Hopper.com; for more on HTS, visit hts.hopper.com.",https://es.linkedin.com/jobs/view/staff-machine-learning-engineer-pricing-and-customization-at-hopper-4502487292,2027-03-18,
 Account Manager,Full-time,Master's Degree,,Bilbao,Information Technology,2026-12-16,2027-03-18,"Quiénes somos En h&k creemos que las grandes cosas se logran en equipo. Somos una consultora tecnológica especializada en Microsoft, IA y servicios de consultoría, con más de 30 años de experiencia en proyectos cloud dentro del ecosistema Microsoft. A esto sumamos la energía de un equipo joven que combina innovación, agilidad y excelencia técnica. Contamos con más de 200 profesionales, hemos acompañado a más de 1. 100 empresas y tenemos presencia en Barcelona, Bilbao, Cartagena y Madrid. Trabajamos con organizaciones líderes en su transformación digital en Europa y LATAM, ofreciendo soluciones end-to-end en ocho áreas, desde M 365 y Azure hasta Copilot, Data & IA, desarrollo e innovación digital. Siempre con un objetivo claro: poner la tecnología al servicio de las personas. Somos Microsoft AI Cloud Solution Partner en Infraestructura, Datos e IA, Innovación Digital y de Aplicaciones, Trabajo Moderno y Seguridad, y contamos con especializaciones avanzadas en Modern Workplace, Seguridad y Azure. Pero más allá de la tecnología o las certificaciones, lo que realmente nos define es cómo trabajamos y con quién lo hacemos. En h&k hablamos de personas. Colaboramos, compartimos logros y aprendemos juntos cada día. Nuestra cultura se basa en la cercanía y la confianza, tanto con nuestros clientes como dentro del equipo. Nuestro propósito es claro: multiplicar capacidades, visión e impacto, siempre con un toque humano. Smart tech, human touch no es solo un lema, es nuestra forma de trabajar, relacionarnos y construir futuro, contigo. El reto que encontrarás.
 • Crear y desarrollar una cartera de clientes, identificando empresas, decisores y nuevas oportunidades.
 • Entender los retos de negocio y traducirlos, junto con los equipos especialistas, en propuestas de consultoría y tecnología con impacto.
@@ -6491,82 +6498,3 @@ Te animamos a formar parte de este equipo humano, donde te formarás y desarroll
 En SGS encontrarás: La oportunidad de marcar la diferencia.
 Un lugar para poder aportar tu valor a la sociedad. Un entorno internacional de espíritu innovador, lleno de retos donde podrás compartir y aprender con los mejores.
 ¡Tu nos defines, tú haces SGS!",https://jobs.smartrecruiters.com/SGS/744000166627979-ayudante-de-emisiones,,
-Global Technical Reviewer - MDSAP,Full-time,"Skills & Knowledge
-Medical device knowledge/codes.
-Good communication techniques through electronic mediums.
-Good written English skills (as reports will be reviewed/queried in English).
-Ability to work with online systems.
-Experience
-Essential
-Four years professional experience in the field of healthcare products or related activities, such as in manufacturing, auditing or research, of which two years shall be in the design, manufacture, testing or use of the device or technology to be assessed or related to the scientific aspects to be assessed.
-Fluency in English (must have).
-Desirable
-Broad range of codes and previous technical review experience.
-Experience as medical device auditor/technical reviewer is an asset.
-Experience of working to KPI’s.
-Experience of planning own workload/priorities.
-Qualifications
-Successful completion of a university or technical college degree or equivalent qualification in relevant studies e.g. medicine, pharmacy, engineering or other relevant sciences.
-MDSAP Lead Auditor Qualification (must have).
-Please submit your application with a CV in English.
-Please note that we do not offer relocation or visa sponsorship. Only candidates who already have the legal right to work in their country of residence will be considered.",Mid-Senior Level,"Madrid, MD, Spain",Other,2026-12-11,,"Main Purpose of Role:
-To conduct reviews of MDSAP reports and packs and approve or raise queries based on technical and procedural knowledge.
-Ensure that reviews are technically sound and in compliance with all applicable regulations, standards, guidelines and Regulatory Authority expectations.
-Ensure that the highest level of service is provided through efficient service delivery and that customer requirements are met.
-Ensure adherence to SGS Policies, procedures and processes.
-As a member of the Global Medical Device office (MDO) to minimise risks associated with medical device certification.
-Verifies that audit documentation for QMS on-site as well as technical documentation assessment (for example Canada and Australia) follows the ISO 13485, MDSAP and medical device regulations and internal procedures and allow a good understanding of the audit trail and support the relevant evidence of compliance of the audited company.
-Verifies that all major nonconformities and any unsolved issue have been addressed and closed out before transferring the audit pack for certification decision. • Verifies MDSAP audit packs for QMS audit and any changes.
-Maintains close contact with the auditors, Certificate Decision Makers and relevant Programme and Certification Managers and contributes to meeting operations objectives and Key Performance Indicators to deliver certificates to SGS clients and maintain regulatory compliance.
-Key Accountabilities
-Maintain up-to-date understanding of MDSAP requirements, including all jurisdiction requirements, regulatory transmittals, MDSAP Audit Approach manual, and all associated standards.
-Maintain up-to-date understanding of the MDSAP grading system, corrective and preventive. action, and use of the NGE form.
-Review MDSAP audit packs according to specified requirements.
-Generate Query Sheets for any noted deficiencies in the MDSAP audit pack.
-Review and accept/reject query corrections.
-Submit final approved documents to the Global MDSAP administrator for submission to REPs.
-Submit final approved documents to CertIQ and approve the MDSAP pack.
-Participate in team meetings.
-Maintain on-time reviews based on Regulatory requirements.
-Participate in achievement of KPIs.
-Signature authority for final MDSAP reports and NGE.
-If approved as an AO submitter, make submissions to REPs as required.
-The Technical Reviewer establishes whether the audit report pack demonstrates that the audit has addressed the requirements of the specific standards/normative documents, including any additional accreditation requirements specific to the standards.
-That the audit has been carried out and associated documentation completed in accordance with relevant procedures; including verification that the auditor/audit team were confirmed as competent.
-That the auditor/audit team members have applied principles and practices associated with undertaking audits; in particular those relating to reporting audit findings and decision-making processes.
-Appreciate the business/industry environment in which the audit took place and understand and make judgement on the auditors’ interpretation and reporting of the audit findings and decision-making rationale.
-Offering support and help to Certification Decision Makers.
-Ensure full compliance with the Company’s Code of Integrity & Professional Conduct.
-Ensure SGS operates in accordance with professional, ethical, legal and accreditation requirements to maintain all approvals.
-Maintain and develop personal professional capabilities to ensure knowledge and understanding of sector expectations is up to date.
-Reporting data on the daily workload and any technical issue.
-
-Skills & Knowledge
-Medical device knowledge/codes.
-Good communication techniques through electronic mediums.
-Good written English skills (as reports will be reviewed/queried in English).
-Ability to work with online systems.
-Experience
-Essential
-Four years professional experience in the field of healthcare products or related activities, such as in manufacturing, auditing or research, of which two years shall be in the design, manufacture, testing or use of the device or technology to be assessed or related to the scientific aspects to be assessed.
-Fluency in English (must have).
-Desirable
-Broad range of codes and previous technical review experience.
-Experience as medical device auditor/technical reviewer is an asset.
-Experience of working to KPI’s.
-Experience of planning own workload/priorities.
-Qualifications
-Successful completion of a university or technical college degree or equivalent qualification in relevant studies e.g. medicine, pharmacy, engineering or other relevant sciences.
-MDSAP Lead Auditor Qualification (must have).
-Please submit your application with a CV in English.
-Please note that we do not offer relocation or visa sponsorship. Only candidates who already have the legal right to work in their country of residence will be considered.
-
-Why SGS?
-Global and very stable company, world leader in the TIC (Testing, Inspection and Certification) industry.
-Flexible schedule and hybrid/remote model.
-SGS university and Campus for continuos learning options.
-Multinational environment where you will work with colleagues from multiple continents.
-Benefits platform.
-Join Us:
-At SGS we believe in innovation, collaboration, and continuous improvement. We offer a supportive and inclusive work environment that encourages professional growth and personal development.",https://jobs.smartrecruiters.com/SGS/744000166639179-global-technical-reviewer-mdsap?oga=true,,SGS,,Medical Device,,,,,"We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 99,600 employees operate a network of 2,600 offices and laboratories, working together to enable a better, safer and more interconnected world.
-At SGS, we have an open corporate and international culture. We offer a dynamic work environment in a leading global company. Our high professional standards and our sustainability approach guarantee you a future-oriented work environment. We invest in our employees for the long term and are committed to supporting your development within the company. Our business principles include: Integrity, Health, Safety & Environment, Quality & Professionalism, Respect, Sustainability, and Leadership.",https://jobs.smartrecruiters.com/SGS/744000166639179-global-technical-reviewer-mdsap,,
