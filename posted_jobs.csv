@@ -1,4 +1,76 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Full Stack Software Engineer,Full-time,"Required Technical Skills
+Strong engineering foundations with microservices, concurrency applying design patterns, 12 factor app principles and having a tidy first mindset.
+Solid background in REST APIs, event-driven services and distributed systems.
+Practical knowledge of cloud environments (AWS, GCP, or Azure).
+Experience with Docker, containerized development, and CI/CD pipelines.
+Understanding of MLOps concepts.
+Bonus
+Familiarity / Some level of expertise with Go and/or Python.
+Experience with HTML, CSS, and server-side rendering frameworks (Go templates, etc.).
+Experience with microservice-first architectures.
+Exposure to LLM-powered applications, agent frameworks, or vector databases.
+Experience building internal developer tools or platforms.
+Familiarity with Kubernetes or serverless frameworks.
+Experience in early-stage, high-velocity environments.
+Who You Are
+A pragmatic builder: You love shipping functional products quickly and evolving them with feedback.
+A full-stack problem solver comfortable moving across backend, frontend, and cloud.- A systems thinker who cares about architecture and platform foundations.
+A collaborator who enjoys working with AI engineers, product managers, and business partners.
+An owner who delivers reliable, scalable, maintainable systems.",Mid-Senior Level,"Madrid, MD, Spain",Information Technology,2026-12-22,,"We are hiring a Full-Stack Engineer to build the core cloud platform that powers AI adoption across SGS. This is a hands-on engineering role where you will design and implement the foundational services, UIs, and tooling that allow AI engineers, software developers, and business teams to rapidly assemble solutions using reusable “Lego Bricks” (microservices, AI agents, data pipelines, and MLOps components).
+You will work side-by-side with AI engineers, delivering microservices, internal tools, lightweight UIs, and developer-facing components that make AI delivery fast, compliant, and scalable.
+We are at an early stage — this role is for someone who wants to move fast, learn fast, and build from scratch.
+What You'll Build and Own
+Cloud Platform Foundations
+Build the first version of our internal developer platform using Go, lightweight HTML templates,and server-driven rendering.
+Design and implement core microservices (identity, data access, orchestration, monitoring, usage metering, etc.).
+Establish clean, composable service boundaries enabling AI teams to plug in new “bricks” easily.
+Web & UI Layer for AI Products and Tools
+Deliver pragmatic UIs using Go templates and pure HTML initially, then evolve toward a Go + Tailwind CSS + Templ + HTMX architecture.
+- Build internal dashboards, admin tools, observability screens, and orchestration interfaces for AI agents and ML workflows.
+Developer Experience (DX) & Internal APIs
+Create APIs, CLIs, and utilities that enable AI engineers to deploy models, create agentic workflows, and integrate with shared components.
+Implement standards for API ergonomics, microservice contracts, and versioning.
+MLOps & AI Agent Enablement
+Collaborate with AI engineers to support model deployment, evaluation tooling, vector DB access, and agent orchestration.
+Provide the infrastructure primitives that allow the business teams to scale prototypes into production systems.
+Building for Speed and Evolution
+Ship fast, iterate fast: deliver valuable slices of functionality while the platform is still taking shape.
+Help shape the architectural blueprint for a scalable platform as the organization grows.
+
+Required Technical Skills
+Strong engineering foundations with microservices, concurrency applying design patterns, 12 factor app principles and having a tidy first mindset.
+Solid background in REST APIs, event-driven services and distributed systems.
+Practical knowledge of cloud environments (AWS, GCP, or Azure).
+Experience with Docker, containerized development, and CI/CD pipelines.
+Understanding of MLOps concepts.
+Bonus
+Familiarity / Some level of expertise with Go and/or Python.
+Experience with HTML, CSS, and server-side rendering frameworks (Go templates, etc.).
+Experience with microservice-first architectures.
+Exposure to LLM-powered applications, agent frameworks, or vector databases.
+Experience building internal developer tools or platforms.
+Familiarity with Kubernetes or serverless frameworks.
+Experience in early-stage, high-velocity environments.
+Who You Are
+A pragmatic builder: You love shipping functional products quickly and evolving them with feedback.
+A full-stack problem solver comfortable moving across backend, frontend, and cloud.- A systems thinker who cares about architecture and platform foundations.
+A collaborator who enjoys working with AI engineers, product managers, and business partners.
+An owner who delivers reliable, scalable, maintainable systems.
+
+What We Offer
+High impact from day one: Build the platform powering SGS's global AI strategy.
+Startup speed with enterprise scale and resources.
+Competitive compensation aligned with the strategic importance of the role.
+Opportunity to work on unique industrial and scientific datasets across materials science, supply chains, and sustainability.
+Growth paths into platform engineering, architecture, or technical leadership.",https://jobs.smartrecruiters.com/SGS/744000168486681-full-stack-software-engineer?oga=true,,SGS,,Information Technology And Services,,,,,"We are
+SGS – the world's leading testing, inspection and certification compan
+y. Today, that mission is driven by data and technology. With 99,500 employees across 2,500 locations, we have a u
+nique opportunity to build world-class digital products.
+We are now launching a
+new AI Hub in Madrid
+to do just that. This is
+your opportunity to build the foundational platform that will power our entire engineering organization.",https://jobs.smartrecruiters.com/SGS/744000168486681-full-stack-software-engineer,,
 Supervisor/a de Calidad Mecánica y Soldadura,Full-time,"¿Que requisitos buscamos en ti?
 Ingeniería Industrial Mecánica o FP Superior en Fabricación Mecánica, Construcciones Metálicas o equivalente
 Al menos 5 años de experiencia en supervisión de calidad mecánica y soldadura en obra industrial, preferentemente instalaciones energéticas, hidráulicas, piping o montaje electromecánico
@@ -5395,16 +5467,3 @@ Veterinario/a Generalista con Cirugía | Hasta 35K | Barcelona,Full-time,Master'
 VETERINARIO/A GENERALISTA,Full-time,,,Bétera,Education & Training,2026-09-18,2027-03-19,"¿Buscas un proyecto profesional donde seguir desarrollando tu práctica clínica y continuar creciendo como veterinario/a? En el Hospital Veterinario Les Alfàbeguesbuscamos incorporar a un/a Veterinario/a Generalistapara formar parte de nuestro equipo clínico. Buscamos un veterinario/a con capacidad para desenvolverse en la actividad clínica general, interés por la medicina hospitalaria y motivación por seguir desarrollando sus competencias dentro de un equipo multidisciplinar. Ofrecemos un entorno de trabajo dinámico, con variedad de casos clínicos, equipamiento y servicios.🐾¿Qué buscamos? Grado o Licenciatura en Veterinaria. Experiencia previa en clínica u hospital veterinario. Capacidad para trabajar con autonomía en medicina general. Capacidad para desenvolverse en la atención de urgencias. Disponibilidad para realizar turnos diurnos y guardias nocturnas, según la organización del servicio. Capacidad de trabajo en equipo, responsabilidad y compromiso. Buenas habilidades de comunicación y orientación a la atención al cliente. Actitud proactiva y motivación por el aprendizaje continuo.🌱¿Qué te ofrecemos? Incorporación a un hospital veterinario con actividad clínica y hospitalaria. Trabajo en un entorno multidisciplinar, con acceso a diferentes especialidades y recursos diagnósticos. Autonomía en el ejercicio de la medicina general, con posibilidad de consulta y apoyo de otros profesionales del equipo. Formación continuada y participación en sesiones clínicas. Posibilidades de crecimiento y desarrollo profesional dentro de la organización. Política retributiva interna estructurada, basada en criterios objetivos, experiencia, responsabilidad, competencias y evolución profesional. Desarrollo profesional y crecimiento🐾¿Cuáles serán tus funciones? Atender consultas de medicina general y urgencias veterinarias. Atender y realizar el seguimiento de pacientes hospitalizados. Participar en la atención de urgencias y emergencias durante los turnos diurnos y nocturnos. Realizar procedimientos médicos y/o quirúrgicos acordes con su experiencia y competencias. Colaborar con los distintos servicios y especialidades del hospital. Mantener una comunicación cercana, clara y empática con los tutores de los pacientes y compañeros/as de centros remisores. Garantizar una adecuada continuidad asistencial y transmisión de información entre turnos. Participar en sesiones clínicas y actividades de formación interna. Creemos en el desarrollo del talento dentro de nuestro equipo. Por ello, ofrecemos posibilidades de evolución profesional vinculadas a la adquisición de nuevas competencias, la experiencia clínica y el grado de responsabilidad asumido. La evolución podrá orientarse hacia una mayor especialización, el desarrollo de determinadas áreas clínicas o la asunción progresiva de nuevas responsabilidades dentro del hospital. Si quieres formar parte de un equipo comprometido con la medicina veterinaria de calidad y buscas un proyecto donde seguir creciendo, queremos conocerte. Contacto: Irina Pascualveterinaria@alfabegues. es.",pascualveterinaria@alfabegues.es,,Hospital Veterinario Les Alfàbegues,https://static.licdn.com/aero-v1/sc/h/xlk678jv0tjp79pv10kglzkf,,,,,,,https://es.linkedin.com/jobs/view/veterinario-a-generalista-4503499876,2027-03-19,"36.000,00 €
  -
  45.000,00 €"
-Ingeniero de alta tensión,Full-time,Master's Degree,,Sevilla,Staffing and Recruiting,2026-12-02,2027-03-19,"Desde Haysestamos buscando un/a Ingeniero/a de Líneas de Alta Tensiónpara incorporarse a una empresa consolidada y en crecimiento, especializada en proyectos de ingeniería eléctrica. La persona seleccionada formará parte del Departamento de Líneas de Alta Tensión, participando en el diseño, cálculo y desarrollo de proyectos de líneas eléctricas, tanto aéreas como subterráneas.¿Cuáles serán tus funciones? Diseño, cálculo y redacción de proyectos de líneas eléctricas de alta tensión (AT), tanto aéreas como subterráneas. Elaboración de planos y documentación técnica mediante Auto CAD. Utilización de herramientas especializadas como PLS-CADD y PLS-TOWER para el diseño y cálculo de líneas eléctricas. Supervisión técnica y seguimiento de obras de líneas de alta tensión. Planificación y control de proyectos mediante Microsoft Project. Elaboración de mediciones y presupuestos con Presto.¿Qué buscamos? Grado o Máster en Ingeniería Eléctrica, Industrial o Mecánica. Experiencia mínima de 3 años en diseño y cálculo de líneas eléctricas de alta tensión. Conocimientos avanzados de PLS-CADD, PLS-TOWER y Auto CAD. Manejo de Microsoft Project y Presto. Disponibilidad para realizar desplazamientos puntuales. Perfil autónomo, proactivo, resolutivo y con capacidad de adaptación.¿Qué ofrecemos? Contrato indefinido y proyecto profesional estable. Modalidad de trabajo 100% presencial, con flexibilidad horaria. Paquete de retribución flexible: tarjeta restaurante, seguro médico y ticket guardería. Plan de formación continua y desarrollo profesional. Posibilidad de asumir responsabilidades y liderar proyectos. Incorporación a una empresa consolidada, con un entorno técnico especializado y en crecimiento.📩¿Te interesa esta oportunidad?¡Inscríbete en la vacante o mandame un mensaje junto con tu CV a ana. fraile@hays. es!¡Estaremos encantados de conocer tu perfil!",ana.fraile@hays.es,https://uk.linkedin.com/company/hays,Hays,http://www.haysplc.com/~/media/Images/H/Hays/logo/hays-logo-svg-2025.svg?iar=0,Staffing and Recruiting,,Public Company,http://www.haysplc.com,"London, England","At Hays, we believe that the right job can transform a person's life - and the right person can transform a business. 
-
-From career‑defining opportunities to complex workforce strategies, we connect ambition with opportunity - helping people and organisations reimagine what’s possible.
-
-Every year we place over 200,000 professionals into new roles. Whether it’s a permanent role or a temporary contract, our specialist consultants provide tailored advice and market intelligence to accelerate careers, from emerging talent to executive leadership. 
-
-For organisations, our expert teams build recruitment and workforce solutions shaped by real-time market insights, local expertise and the scale of a world leading specialist in white collar hiring.
- 
-With operations in 30 countries, over 200 offices and 9,500 colleagues worldwide, we fill around 1,000 roles every working day.
-
-The future of work isn’t something we’re waiting for.  We’re creating it every day.",https://es.linkedin.com/jobs/view/ingeniero-de-alta-tensi%C3%B3n-at-hays-4500704675,2027-03-19,"59.362,00 €
- -
- 90.115,00 €"
